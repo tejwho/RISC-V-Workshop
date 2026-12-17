@@ -223,7 +223,7 @@ The function is then called from `main()` with the required arguments.
 
 The C program passes its arguments through the ABI-defined argument registers.
 
-![1 to 9 C Program](./images/1_to_9_c.png)
+![1 to 9 C Program](./images/1_to_9_c.jpg)
 
 ### Assembly Function
 
@@ -243,7 +243,7 @@ The assembly function initializes the registers, performs repeated addition insi
 
 The `.global` directive makes the function visible to the linker, allowing it to be accessed from the C program.
 
-![Assembly Function](./images/load_s_asm_func.png)
+![Assembly Function](./images/load_s_asm_func.jpg)
 
 ## Lab 2 – Compilation and Execution Using Spike
 
@@ -283,7 +283,7 @@ The result is verified mathematically:
 
 This confirms that the C program successfully passed its arguments to the assembly function and received the correct return value.
 
-![Compilation and Spike Execution](./images/compile_spike_sum.png)
+![Compilation and Spike Execution](./images/compile_spike_sum.jpg)
 
 ## Lab 3 – Examining Machine Instructions Using Objdump
 
@@ -308,7 +308,7 @@ It also provides visibility into:
 
 The complete disassembly may contain additional instructions from the C runtime and supporting libraries.
 
-![Objdump Disassembly](./images/objdump_disassembly.png)
+![Objdump Disassembly](./images/objdump_disassembly.jpg)
 
 ## Lab 4 – Running the Program on a RISC-V CPU Using PicoRV32
 
@@ -340,7 +340,7 @@ In this particular run, the count is changed to 2, allowing the program to calcu
 
 The assembly function remains responsible for performing the summation.
 
-![PicoRV32 C Program](./images/picorv32_1to9.png)
+![PicoRV32 C Program](./images/picorv32_1to9.jpg)
 
 ### Assembly Function for PicoRV32
 
@@ -393,7 +393,7 @@ The output confirms that the program successfully executed on the PicoRV32 proce
 
 The `TRAP` message indicates the processor's trap condition at the end of the firmware execution in this testbench. In this experiment, it marks program termination rather than indicating an arithmetic failure.
 
-![PicoRV32 Execution](./images/output_files_picorv32.png)
+![PicoRV32 Execution](./images/output_files_picorv32.jpg)
 
 ## Lab 6 – Generated Firmware Files
 
@@ -447,7 +447,7 @@ Program Output
 
 This experiment demonstrates how software is converted into firmware that can be loaded and executed by a processor implemented in hardware description language.
 
-![Generated PicoRV32 Files](./images/output_files_picorv32.png)
+![Generated PicoRV32 Files](./images/output_files_picorv32.jpg)
 
 ---
 
