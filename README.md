@@ -33,8 +33,8 @@ The practical exercises demonstrate how C programs can be compiled into RISC-V m
 
 | Day | Topics Covered |
 |---|---|
-| [Day 1](Day-01/) | RISC-V fundamentals, RV64I, integer representation, C programming, ISA-to-RTL concepts and Spike simulation |
-| [Day 2](Day-02/) | ABI, memory organisation, endianness, register conventions, C and assembly integration, Spike, Objdump and PicoRV32 simulation |
+| [Day 1](Day-1/) | RISC-V fundamentals, RV64I, integer representation, C programming, ISA-to-RTL concepts and Spike simulation |
+| [Day 2](Day-2/) | ABI, memory organisation, endianness, register conventions, C and assembly integration, Spike, Objdump and PicoRV32 simulation |
 
 ## Day-wise Documentation
 
@@ -51,7 +51,7 @@ Focused on understanding the fundamentals of RISC-V architecture, RV64I, integer
 - Software-to-hardware execution flow.
 - Introduction to Spike simulation.
 
-**[Explore Day 1 →](Day-01/)**
+**[Explore Day 1 →](Day-1/)**
 
 ### Day 2 – Application Binary Interface (ABI) and Basic Verification Flow
 
@@ -71,7 +71,7 @@ Focused on understanding how software communicates with processor hardware throu
 - PicoRV32 processor simulation using Icarus Verilog.
 - Firmware generation and execution.
 
-**[Explore Day 2 →](Day-02/)**
+**[Explore Day 2 →](Day-2/)**
 
 ## Key Learning Outcomes
 
